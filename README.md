@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="maddie_logo/maddie_logo.svg" alt="MADDIE logo" width="560">
+  <img src="maddie_logo.svg" alt="MADDIE logo" width="560">
 </p>
 
 # MADDIE
