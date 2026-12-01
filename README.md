@@ -4,7 +4,7 @@
 
 # MADDIE
 
-**MADDIE** stands for **M**etabolomics **A**ssessment, **D**ata processing, **D**iscovery, **I**nterpretation, and **E**valuation.
+**MADDIE** stands for **M**etabolomics **A**ssessment, **D**ata processing, **D**iscovery, **I**nterpretation, and **E**ducation.
 
 MADDIE is a human-supervised large language model (Claude) skillset that takes untargeted LC-MS/MS metabolomics data from a raw feature table to referenced, testable biological hypotheses within hours. It accompanies the paper:
 
@@ -20,7 +20,7 @@ Untargeted metabolomics can reveal rich biology, but the complexity of analysis,
 
 MADDIE is a set of plain-language instructions that the language model reads at run time. It is packaged as one Claude skill (a router file, `SKILL.md`, plus reference files) that reads each stage's instructions only when that stage begins.
 
-**Inputs.** Outputs of a GNPS2 [Everything Bagel](https://gnps2.org) feature-based molecular networking (FBMN) job (feature table, library annotations, network files, task parameters), sample metadata, and a statement of your biological question and group comparisons. Feature tables from other processing software, or tables already filtered or normalized upstream, can also be used; MADDIE records which steps were performed upstream and does not repeat them. Optional inputs (batch information, run order, internal standards) improve QC.
+**Inputs.** Outputs of a GNPS2 [Everything Bagel](https://gnps2.org) job (feature table, library annotations, network files, task parameters), sample metadata, and a statement of your biological question and group comparisons. Feature tables from other processing software, or tables already filtered or normalized upstream, can also be used; MADDIE records which steps were performed upstream and does not repeat them. Optional inputs (batch information, run order, internal standards) improve QC.
 
 **Workflow.**
 
