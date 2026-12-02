@@ -62,7 +62,7 @@ Tips from beta-testing:
 
 ## Versions and updates
 
-The current version of MADDIE is v4.3. 
+The current version of MADDIE is v4.4. 
 
 New versions of the MADDIE skillset are released and maintained in this repository. Check the releases and version history here for the latest version. Each PDF report records the skillset version used at the top.
 
