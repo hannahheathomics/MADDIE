@@ -8,8 +8,8 @@
 
 MADDIE is a human-supervised large language model (Claude) skillset that takes untargeted LC-MS/MS metabolomics data from a raw feature table to referenced, testable biological hypotheses within hours. It accompanies the paper:
 
-> **Human-supervised language model interpretation of untargeted metabolomics within hours**
-> Heath H, de Pessemier B, Patel L, Wang C, Seo J, Lee K, Nelson M, Caraballo-Rodríguez AM, Zemlin J, Brito A, Mannochio Russo H, La Frano MR, Dorrestein PC.
+> **MADDIE: A human-supervised language model workflow aids biological interpretation of untargeted metabolomics experiments**
+> Heath H, de Pessemier B, Patel L, Wang C, Lee K, Seo J, Nelson M, Caraballo-Rodríguez AM, Zemlin J, Charron-Lamoureux V, Kang KB, Wang M, Brito A, Mannochio Russo H, Knight R, La Frano MR, Dorrestein PC.
 > *(citation and DOI to be added upon publication)*
 
 ## Why MADDIE?
@@ -62,9 +62,11 @@ Tips from beta-testing:
 
 ## Versions and updates
 
+The current version of MADDIE is v4.3. 
+
 New versions of the MADDIE skillset are released and maintained in this repository. Check the releases and version history here for the latest version. Each PDF report records the skillset version used at the top.
 
-The analyses in the paper used skillset versions 3.0, 3.4, and 4.3, all available here.
+The analyses in the paper used skillset versions 3.0 and 4.3, all available here.
 
 ## Data and code
 
